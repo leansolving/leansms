@@ -1,0 +1,36 @@
+# Lean build artifacts
+.lake/
+lake-packages/
+
+# Claude Code local configuration
+CLAUDE.md
+CLAUDE-archive.md
+PROCESS_NOTES.md
+EXPERTISE/
+.claude/
+.mcp.json
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
+# Generated example artifacts (regenerate with experiments/run.py or CLI generators)
+examples/*/
+!examples/cages_k3_g5_n8/
+!examples/murty_simon_n5/
+!examples/turan_n7_c4_m13/
+
+# Experiment results (regenerate with experiments/run.py)
+experiments/results/*.csv
+experiments/__pycache__/
+
+# Python venv
+.venv/
