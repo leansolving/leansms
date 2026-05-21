@@ -66,8 +66,6 @@ LeanSMS uses a two-phase approach to keep proofs tractable:
 2. **Phase 1 (SMS)** — Run SMS to explore the search space and collect symmetry-breaking clauses. Each clause is verified in Lean via `verifyDominationFull`.
 3. **Phase 2 (LRAT)** — Run CaDiCaL (without SMS) on the extended CNF (base + verified symmetry clauses) to produce an LRAT proof. Verify the LRAT proof in Lean.
 
-The symmetry-breaking step is what makes this practical — it reduces proof sizes by orders of magnitude (e.g., 99% reduction for Turán on 7 vertices).
-
 ## Project structure
 
 ```
