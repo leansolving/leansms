@@ -7,7 +7,7 @@ A Lean 4 frontend for [SAT Modulo Symmetries (SMS)](https://sat-modulo-symmetrie
 
 ## Requirements
 
-- [elan](https://github.com/leanprover/elan) — manages the exact Lean and Mathlib versions pinned by the project; install it before anything else
+- [elan](https://github.com/leanprover/elan): manages the exact Lean and Mathlib versions pinned by the project; install it before anything else
 - [SMS](https://sat-modulo-symmetries.readthedocs.io/en/latest/) with LRAT and symmetry output collection
 
 ## Build
@@ -108,9 +108,9 @@ We already include three instance examples that work out of the box:
 | Cages | No 3-regular girth-5 graph on 8 vertices | `Theorems/Cages3_5_8.lean` |
 
 Each theorem follows a three-step pattern:
-1. **General framework** (`*General.lean`) — Defines an `EncodingSpec` with the property, encoding, completeness proof, and isomorphism invariance. Uses the general `trustModel_impossibility` theorem to verify the pipeline.
-2. **Generate artifacts** — Run the corresponding executable to produce CNF, symmetry clauses, and LRAT proof files.
-3. **Instance theorem** — Loads generated files via `include_str`, verifies with `native_decide`, and instantiates the general theorem.
+1. **General framework** (`*General.lean`): defines an `EncodingSpec` with the property, encoding, completeness proof, and isomorphism invariance. Uses the general `trustModel_impossibility` theorem to verify the pipeline.
+2. **Generate artifacts**: run the corresponding executable to produce CNF, symmetry clauses, and LRAT proof files.
+3. **Instance theorem**: loads generated files via `include_str`, verifies with `native_decide`, and instantiates the general theorem.
 
 New instances can be added by running a generate executable and writing a short instance file that follows the same pattern.
 
