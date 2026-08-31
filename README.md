@@ -114,4 +114,26 @@ Each theorem follows a three-step pattern:
 
 New instances can be added by running a generate executable and writing a short instance file that follows the same pattern.
 
+## Citation
+
+If you use LeanSMS in your work, please cite the [original paper](https://link.springer.com/chapter/10.1007/978-3-032-32589-1_8):
+
+```bibtex
+@InProceedings{leansms2026,
+author="Kirchweger, Markus
+and Manrique, Pablo
+and Szeider, Stefan",
+editor="Biere, Armin
+and Lutz, Carsten
+and Negri, Sara",
+title="Formally Verified Graph Generation with SAT Modulo Symmetries and Lean",
+booktitle="Automated Reasoning",
+year="2026",
+publisher="Springer Nature Switzerland",
+address="Cham",
+pages="117--135",
+abstract="In this paper, we present the first proof-of-concept framework for end-to-end formally verified graph generation. Our approach integrates SAT modulo symmetries with the Lean proof assistant, providing a unified, machine-checked verification pipeline that spans high-level graph-theoretic specifications, propositional encodings, symmetry-breaking mechanisms, and solver-based search. By formalizing graph invariance and symmetry reasoning within Lean, we eliminate common trust assumptions and obtain fully certified non-existence results. We evaluate the framework on three benchmark classes of graph-generation problems, showing practical feasibility on nontrivial unsatisfiable instances.",
+isbn="978-3-032-32589-1"
+}
+```
 
